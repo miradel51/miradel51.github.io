@@ -10,7 +10,7 @@ venue: 'Sydney, Australia'
 paperurl: 'https://www.researchgate.net/publication/407042877_Mixture_of_Spectral_Experts_for_Audio_Deepfake_Detection'
 citation: '<br>
 @inproceedings{qiu26_interspeech,<br>
-  title     = {{Mixture of Spectral Experts for Audio Deepfake Detection}},<br>
+  title     = {Mixture of Spectral Experts for Audio Deepfake Detection},<br>
   author    = {Yaxuan Qiu and Zhe Li and Mieradilijiang Maimaiti and Zunwang Ke and Wushour Silamu},<br>
   year      = {2026},<br>
   booktitle = {{Interspeech 2026}},<br>
