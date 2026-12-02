@@ -6,7 +6,7 @@ excerpt: ''
 date: 2026-12-01
 author: Zhexin Li, <b>Mieradilijiang Maimaiti</b>*, Jiaxin Wang, Yi Chen, Yu Pei, and Wushour Silamu
 conference: In The 41st Annual AAAI Conference on Artificial Intelligence <b>AAAI (2027)</b> (*=corresponding author)
-venue: 'Sydney, Australia'
+venue: 'Montréal, Canada'
 paperurl: 'https://openreview.net/forum?id=LeaxcbZGq0&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions)'
 citation: '<br>
 @inproceedings{zhexin_aaai27,<br>
