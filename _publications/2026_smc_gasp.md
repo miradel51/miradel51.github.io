@@ -6,14 +6,17 @@ excerpt: ''
 date: 2026-06-16
 author: Sen Zhang, <b>Mieradilijiang Maimaiti</b>*, and Wushour Silamu
 conference: In IEEE International Conference on Systems, Man, and Cybernetics <b>(IEEE SMC,2026)</b> (*=corresponding author)
-venue: ''
-paperurl: 'https://www.researchgate.net/publication/412045419_GASP_Graph-Augmented_Soft_Prompt_Tuning_for_Few-Shot_Text_Classification'
+venue: 'Bellevue, WA, USA'
+paperurl: 'https://ieeexplore.ieee.org/document/11789134'
 citation: '<br>
 @inproceedings{zheng2026_gasp,<br>
   title={GASP: Graph-Augmented Soft Prompt Tuning for Few-Shot Text Classification},<br>
   author={Sen Zhang, Mieradilijiang Maimaiti, and Wushour Silamu},<br>
-  journal={IEEE SMC},<br>
+  booktitle={2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)},<br>
   year={2026},<br>
+  pages={1262-1267},<br>
+  doi= {10.1109/SMC63593.2026.11789134},<br>
+  issn= {2380-1352},<br>
 }'
 
 ---
@@ -26,4 +29,4 @@ Compared with graph-based STC methods, GRAPHPROMPT does not require document-lev
 Experiments on six datasets under a unified 20-shot protocol (20 training and 20 validation instances per class) over five random splits show that GRAPHPROMPT consistently outperforms a graph-only WORDGCN baseline and standard soft prompt tuning, and yields additional gains over strong BERT-only tuning on sparse domains, 
 while incurring only modest overhead relative to vanilla soft prompts.
 
-\[[PDF](https://www.researchgate.net/publication/412045419_GASP_Graph-Augmented_Soft_Prompt_Tuning_for_Few-Shot_Text_Classification)\] \[[Slides](https://miradel51.github.io/files/smc2026_zhangsen_slides.pdf)\]
+\[[PDF](https://ieeexplore.ieee.org/document/11789134)\] \[[Slides](https://miradel51.github.io/files/smc2026_zhangsen_slides.pdf)\]
