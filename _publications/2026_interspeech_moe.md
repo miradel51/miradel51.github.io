@@ -7,7 +7,7 @@ date: 2026-06-04
 author: Yaxuan Qiu, Zhe Li, <b>Mieradilijiang Maimaiti</b>*, Zunwang Ke, Yanbing Li, and Wushour Silamu
 conference: In International Conference <b>Interspeech (2026)</b> (*=corresponding author)
 venue: 'Sydney, Australia'
-paperurl: 'https://www.researchgate.net/publication/407042877_Mixture_of_Spectral_Experts_for_Audio_Deepfake_Detection'
+paperurl: 'https://www.isca-archive.org/interspeech_2026/qiu26_interspeech.html'
 citation: '<br>
 @inproceedings{qiu26_interspeech,<br>
   title     = {Mixture of Spectral Experts for Audio Deepfake Detection},<br>
