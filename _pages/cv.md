@@ -69,6 +69,7 @@ redirect_from:
     * Ahmad Hassan (from Pakistan), Master, 01/2026-present, Xinjiang University
     * Asad Naeem (from Pakistan), Master, 10/2026-present, Xinjiang University
     * Ylyas Yylkybayev (from Turkmenistan), Master, 10/2026-present, Xinjiang University
+    * Fadila Elsa Nyampa (from Burkina Faso), Master, 12/2026-present, Xinjiang University
 
 * 🤝 Co-advised Students
   * Chinese Students
