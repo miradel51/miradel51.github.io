@@ -30,4 +30,4 @@ When VVT extracts no candidate claim, or none is verified as supported, it falls
 Experiments on M3-AmbigCaps, WMT Visual Genome, and Multi30K across 13 translation directions show that VVT consistently outperforms text-only and whole-image multimodal baselines and significantly outperforms strong prior MMT systems across multiple evaluation metrics. 
 Further analyses show that VVT filters unsupported evidence, responds to mismatched images, remains robust under visual perturbations, and relies more on visual input during verification.
 
-\[[PDF](https://openreview.net/forum?id=LeaxcbZGq0&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions))\]
+\[[PDF](https://openreview.net/forum?id=LeaxcbZGq0&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions))\] \[[Code](https://github.com/lizhexin0118/VVT)\]
