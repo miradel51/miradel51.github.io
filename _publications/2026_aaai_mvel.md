@@ -31,4 +31,4 @@ Without UNPIE-specific training, tuning, or checkpoint selection, the same check
 across three backbones on a 607-pair subset of German, French, and Korean visual puns; all nine gains remain significant after Holm correction ($p<0.001$). 
   Human evaluation further supports the CoMMuTE generation gains. However, Rank generally improves faster than FreeGen, and conditional realization among Rank-successful pairs does not improve consistently. MVEL therefore provides effective prior-adaptive visual preference calibration without closing the dissociation, leaving generative realization as a separate open challenge.
 
-\[[PDF](https://openreview.net/forum?id=Cesxgg7f1P&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions))\]
+\[[PDF](https://openreview.net/forum?id=Cesxgg7f1P&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions))\] \[[Code](https://github.com/wangwangwangjiaxin/MVEL)\]
