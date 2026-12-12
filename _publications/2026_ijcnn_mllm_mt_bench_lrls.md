@@ -7,13 +7,18 @@ date: 2026-03-20
 author: Shuoshuo Hou, <b>Mieradilijiang Maimaiti</b>*, Zhexin Li, Jiaxin Wang, Ahmad Hassan, Kaishaer Jiapaer, Nilufar Abdurakhmonova, Urinbayeva Roza, Madina Mansurova, Shormakova Assem, Gulnar Murat, Wu Le, and Wushour Silamu
 conference: In International Joint Conference on Neural Networks <b>(IJCNN, 2026)</b> (*=corresponding author) (Main track, Long paper)
 venue: ''
-paperurl: 'https://www.researchgate.net/publication/403332870_Vision-to-Text_Benchmarking_Multimodal_LLMs_on_Extremely_Low-Resource_Languages'
+paperurl: 'https://ieeexplore.ieee.org/document/11813454'
 citation: '<br>
 @inproceedings{shuoshuo2026_mllm_mt_benchmark_lrl,<br>
   title={Vision-to-Text: Benchmarking Multimodal LLMs on Extremely Low-Resource Languages},<br>
   author={Shuoshuo Hou, Mieradilijiang Maimaiti, Zhexin Li, Jiaxin Wang, Ahmad Hassan, Kaishaer Jiapaer, Nilufar Abdurakhmonova, Urinbayeva Roza, Madina Mansurova, Shormakova Assem, Gulnar Murat, Wu Le, and Wushour Silamu},<br>
   journal={International Joint Conference on Neural Networks (IJCNN)},<br>
   year={2026},<br>
+  volume={},<br>
+  number={},<br>
+  pages={1-8},<br>
+  keywords={Modeling;Visualization;Printing;Grounding;Filtering;Multilingual;Comets;Conferences;Measurement;Translation;Multimodal Corpus Construction;Low-Resource Languages;Synthetic Data Generation;Quality Estimation;Visual Grounding},<br>
+  doi={10.1109/IJCNN69854.2026.11813454}},<br>
 }'
 
 ---
@@ -30,4 +35,4 @@ The results show that strong baselines (e.g., Qwen3-VL-8B and LLaVA-v1.6-7B), wh
 such as Visual Genome and Multi30K, with average gains of +7.67, +8.50, and +9.67 on COMET-Kiwi, CLIP, and BERTScore, respectively. The corresponding code and a constructed high-quality multimodal low-resource languages benchmark are publicly available 
 The code is publicly available at \[[Huggingface](https://huggingface.co/datasets/yumoya/SilkRoad-VL)\].
 
-\[[PDF](https://www.researchgate.net/publication/403332870_Vision-to-Text_Benchmarking_Multimodal_LLMs_on_Extremely_Low-Resource_Languages)\] \[[Code](https://huggingface.co/datasets/yumoya/SilkRoad-VL)\] \[[Poster](https://miradel51.github.io/files/ijcnn2026_poster_hss.pdf)\] \[[Slides](https://miradel51.github.io/files/IJCNN26_mllm_corpus.pdf)\]
+\[[PDF](https://ieeexplore.ieee.org/document/11813454)\] \[[Code](https://huggingface.co/datasets/yumoya/SilkRoad-VL)\] \[[Poster](https://miradel51.github.io/files/ijcnn2026_poster_hss.pdf)\] \[[Slides](https://miradel51.github.io/files/IJCNN26_mllm_corpus.pdf)\]
